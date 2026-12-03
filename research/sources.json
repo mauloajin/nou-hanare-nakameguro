@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "nou HaNaRe 中目黒｜フレンチビストロ×土鍋ご飯",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-23:00",
+      "月曜日の営業時間": "17:00-23:00",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "17:00-23:00",
+      "木曜日の営業時間": "17:00-23:00",
+      "金曜日の営業時間": "17:00-23:00",
+      "土曜日の営業時間": "17:00-23:00"
+    },
+    "source": "https://www.google.com/maps?cid=6550314194691923679",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "nou HaNaRe 中目黒｜フレンチビストロ×土鍋ご飯"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=6550314194691923679",
+    "https://tabelog.com/tokyo/A1317/A131701/13247964/",
+    "https://www.instagram.com/hanare_nakameguro/"
+  ],
+  "photoSource": {
+    "folder": "1f1VANtaUEfyqsL7mtSSn6FWhC7SvFvN7",
+    "hero": {
+      "driveId": "1dn9w1-pEzVwJpVgXSfN4clRiXXfow5IO",
+      "title": "IMG_2053.JPG",
+      "width": 1400,
+      "height": 933
+    },
+    "detail": {
+      "driveId": "1-f9oQFZaiHAeRb2LQDWcwi9_IpdRtcck",
+      "title": "IMG_2050.JPG",
+      "width": 800,
+      "height": 1199
+    }
+  },
+  "omissions": [
+    "食べログ共有ページの17席・nou住所・サービス料等をHaNaReへ転用していない。個室と土鍋ご飯は店舗公式備考・現行投稿で一致。"
+  ]
+}
